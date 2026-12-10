@@ -57,7 +57,7 @@ All four GPOs are intended to be linked to the `HR` OU.
 
 The following screenshot records the HR OU and its linked Group Policy Objects.
 
-![HR OU and linked GPO overview](images/01-hr-ou-gpo-overview.jpg)
+![HR OU and linked GPO overview](01-hr-ou-gpo-overview.jpg)
 
 ## 6. GPO 1 — HideClock
 
@@ -74,7 +74,7 @@ User Configuration
 
 Set the policy to **Enabled**, then link the GPO to the `HR` OU.
 
-![HideClock policy configuration](images/02-hideclock-policy-configuration.jpg)
+![HideClock policy configuration](02-hideclock-policy-configuration.jpg)
 
 ### Validation
 
@@ -95,15 +95,15 @@ User Configuration
 
 Set the policy to **Enabled** and link the GPO to the `HR` OU.
 
-![NoProperties policy location](images/04-noproperties-policy-path.jpg)
+![NoProperties policy location](04-noproperties-policy-path.jpg)
 
-![NoProperties policy enabled](images/05-noproperties-policy-enabled.jpg)
+![NoProperties policy enabled](05-noproperties-policy-enabled.jpg)
 
 ### Validation evidence
 
 The supplied screenshot shows the This PC context menu. Use it to check the available context-menu options after the policy has been applied.
 
-![This PC context menu](images/06-this-pc-context-menu.jpg)
+![This PC context menu](06-this-pc-context-menu.jpg)
 
 ## 8. GPO 3 — DisableUSB
 
@@ -129,13 +129,13 @@ Configure the following settings as **Enabled**:
 | WPD Devices: Deny read access | Enabled |
 | WPD Devices: Deny write access | Enabled |
 
-![DisableUSB removable storage policy settings](images/07-disableusb-removable-storage-policies.jpg)
+![DisableUSB removable storage policy settings](07-disableusb-removable-storage-policies.jpg)
 
 ### Validation evidence
 
 The supplied client screenshot records an access-denied message when opening removable media.
 
-![Removable media access denied](images/08-removable-media-access-denied.jpg)
+![Removable media access denied](08-removable-media-access-denied.jpg)
 
 > **Operational note:** These settings restrict the specified removable-storage classes. Validate the effective policy on the target client and test each device type required by the organisation.
 
@@ -155,7 +155,7 @@ User Configuration
 
 Set the policy to **Enabled** and link the GPO to the `HR` OU.
 
-![Remove Task Manager policy configuration](images/09-remove-task-manager-policy.jpg)
+![Remove Task Manager policy configuration](09-remove-task-manager-policy.jpg)
 
 ### Validation
 
@@ -171,7 +171,7 @@ gpupdate /force
 
 A screenshot from the lab records the command in the Run dialog:
 
-![gpupdate force command](images/03-gpupdate-force-command.jpg)
+![gpupdate force command](03-gpupdate-force-command.jpg)
 
 User Configuration policies may require the user to sign out and sign in again before the changes are visible.
 
